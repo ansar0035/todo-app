@@ -17,4 +17,8 @@ resource "azurerm_resource_group" "rg" {
   location = "West Europe"
 }
 
+resource "azurerm_resource_group" "rg2" {
+  name     = "rg-terraform223"
+  location = "West Europe"
+}
 
